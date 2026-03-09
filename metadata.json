@@ -1,0 +1,5 @@
+{
+  "name": "Shorty - Professional URL Shortener",
+  "description": "A professional-grade URL shortener with multi-domain support, statistics, QR codes, and an admin dashboard.",
+  "requestFramePermissions": []
+}
